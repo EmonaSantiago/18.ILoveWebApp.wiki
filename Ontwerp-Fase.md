@@ -81,11 +81,19 @@ In figma werken met grids.
 </details>
 
 ## Ontwerp Fase
+### Schetsen
+<img width="855" alt="Schermafbeelding 2024-01-14 om 18 06 48" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/6a059b44-bbcd-49a7-acc0-91db739ddca5">
+
+
 ### Figma
+
+<img width="250" alt="Schermafbeelding 2024-01-14 om 17 58 10" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/62746462-00b1-4967-a036-3c17cf8d1a9c">
+
 **Desktop ontwerpen**
 
 <img width="312" alt="Schermafbeelding 2024-01-14 om 16 16 44" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/d12be8b8-a6f6-4ee8-b9c9-1759d0ef549f">
 <img width="564" alt="Schermafbeelding 2024-01-14 om 16 17 12" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/3de1868a-1ae1-4f15-b2d4-d73815e34cce">
+
 
 
 
