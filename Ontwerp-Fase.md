@@ -1,8 +1,6 @@
 
 <details><summary>Versie 01</summary>
 
-[**Bekijk het volledige project hier**](https://github.com/EmonaSantiago/proof-of-concept/wiki)
-
 ### snelle schetsen en ontwerpen (analyse)
 
 <img width="237" alt="Schermafbeelding 2022-06-16 om 23 47 49" src="https://user-images.githubusercontent.com/90447045/174171586-f5ccf7ac-0891-4ebb-b760-5e28d248c2b5.png">
@@ -14,33 +12,28 @@
 
 <img width="500" alt="Schermafbeelding 2022-06-20 om 12 43 58" src="https://user-images.githubusercontent.com/90447045/174585279-42a6b67d-ca46-4578-85f0-46a919a7695b.png">
 
+<img width="771" alt="Schermafbeelding 2024-01-14 om 16 05 39" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/a6447048-7e7b-4be2-bb31-60d03c83f83e">
 
-### Landingspagina lay-out
+[**Bekijk het volledige project hier**](https://github.com/EmonaSantiago/proof-of-concept/wiki)
 
-(de API mist nog)
+</details>
 
+<details><summary>Versie 02</summary>
 
-<img width="500" alt="Schermafbeelding 2022-06-24 om 01 09 01" src="https://user-images.githubusercontent.com/90447045/176393990-0bbdce5b-62df-4456-9a9c-54ff90775e9d.png">
-<img width="510" alt="Schermafbeelding 2022-06-24 om 01 14 47" src="https://user-images.githubusercontent.com/90447045/176394003-cb809ad5-4b79-4398-b7c1-42e5db8ed2f4.png">
-<img width="500" alt="Schermafbeelding 2022-06-29 om 10 43 00" src="https://user-images.githubusercontent.com/90447045/176394165-25645669-5b95-4ecc-b656-31dac2689d28.png">
-<img width="500" alt="Schermafbeelding 2022-06-29 om 10 45 34" src="https://user-images.githubusercontent.com/90447045/176394081-c7d0c226-83d8-4274-a9d1-396783b23d20.png">
-
-
-### Detailpagina 
-<img width="1440" alt="Schermafbeelding 2022-06-29 om 10 50 58" src="https://user-images.githubusercontent.com/90447045/176394811-0caf6b4d-0b1d-48d9-9804-dc0682e2de08.png">
-
-### LOGO we love web sessies
-
-(Would have)
-
-<img width="445" alt="Schermafbeelding 2022-07-06 om 09 41 33" src="https://user-images.githubusercontent.com/90447045/177496839-0f4471a9-ed9b-4918-8e8e-b2a87b92aba8.png">
-
+<img width="359" alt="Schermafbeelding 2024-01-14 om 16 13 59" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/22007fd5-fa6a-45ff-ae1f-a1038f7467b5">
+<img width="757" alt="Schermafbeelding 2024-01-14 om 16 14 23" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/f2da442c-c8e7-472c-ac09-c2ebe0c057fe">
 
 
 </details>
 
+<details><summary>Versie 03</summary>
 
-<details><summary>Versie 02</summary>
+<img width="779" alt="Schermafbeelding 2024-01-14 om 16 10 11" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/fe98ead5-882a-4bad-9ade-8c5d7ee0bd77">
+
+
+</details>
+
+<details><summary>Versie 04</summary>
 
 
 # 🎨Ontwerpen
