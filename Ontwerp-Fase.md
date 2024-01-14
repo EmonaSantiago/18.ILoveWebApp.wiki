@@ -80,6 +80,15 @@ In figma werken met grids.
 
 </details>
 
-### Planning
+## Ontwerp Fase
+### Figma
+**Desktop ontwerpen**
+
+<img width="312" alt="Schermafbeelding 2024-01-14 om 16 16 44" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/d12be8b8-a6f6-4ee8-b9c9-1759d0ef549f">
+<img width="564" alt="Schermafbeelding 2024-01-14 om 16 17 12" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/3de1868a-1ae1-4f15-b2d4-d73815e34cce">
+
+
+
+### De volgende stap
 
 Na het hebben van een ontwerp kan ik eindelijk beginnen met het [bouw fase]()! 
