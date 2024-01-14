@@ -8,7 +8,7 @@ Navigatie Analyseer Process.
 ## Project Setup:
 - Start repo: Read-me, Wiki
 - Issues inschieten
-- Project-board up-to-date houden (Bekijk het [ Project Board > ]())
+- Project-board up-to-date houden (Bekijk het [ Project Board > ](https://github.com/users/EmonaSantiago/projects/16/views/1?layout=board))
 
 ProjectBoard method:
 - 🔴 Hygraph
