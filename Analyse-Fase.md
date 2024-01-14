@@ -56,4 +56,4 @@ Studenten, docenten en geïnteresseerden.
 - Creative coding
 
 # De planning
-Na het opzetten/analyseren van de opdracht is alles duidelijk. Nu verder naar [Ontwerpen !!!]()
+Na het opzetten/analyseren van de opdracht is alles duidelijk. Nu verder naar [Ontwerpen !!!](https://github.com/EmonaSantiago/18.ILoveWebApp/wiki/Ontwerp-Fase)
