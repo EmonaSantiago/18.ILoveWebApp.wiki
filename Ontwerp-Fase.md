@@ -33,7 +33,9 @@
 
 </details>
 <details><summary>Versie 04</summary>
+
 ## Ontwerp Fase
+
 ### Schetsen
 <img width="855" alt="Schermafbeelding 2024-01-14 om 18 06 48" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/6a059b44-bbcd-49a7-acc0-91db739ddca5">
 
