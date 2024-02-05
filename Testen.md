@@ -1,4 +1,6 @@
 ###  Test fase
+<img width="473" alt="Schermafbeelding 2024-02-05 om 14 44 06" src="https://github.com/EmonaSantiago/18.ILoveWebApp/assets/90447045/809c46c3-1fb7-4881-bc58-694be0759e98">
+
 ## Responsive
 Mobile & Desktop versies
 
